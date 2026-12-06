@@ -1,4 +1,6 @@
-# Kit de vídeos — Curiosidades do Mundo
+# Kit de vídeos — Ponto X (antigo Curiosidades do Mundo)
+
+Marca na tela: "PONTO X" em roxo (engine.py: BRAND / BRAND_COR), desde 06/12/2026.
 
 > Antes de tudo leia `regras_plataformas.md` (legendas, hashtags, rótulos de IA, variedade).
 

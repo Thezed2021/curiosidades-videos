@@ -35,6 +35,8 @@ ATONAS = {
 # correções de pronúncia (palavra minúscula -> IPA). Acrescente quando o
 # usuário apontar uma palavra falada errada.
 LEX = {
+    # sozinhos, o espeak lê o NOME do acento ("é agudo", "a grave")
+    "é": "ˈɛ", "à": "a",
 }
 
 _WORD = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ'-]+|[0-9]+|[.,!?;:…—]")

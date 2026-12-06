@@ -35,7 +35,8 @@ TRANS = 0.40  # duração da transição em íris
 WHITE = (255, 255, 255); YELLOW = (255, 214, 10); BLACK = (0, 0, 0)
 CYAN = (64, 220, 255); ORANGE = (255, 140, 40); RED = (255, 70, 70)
 GREEN = (80, 230, 120); PURPLE = (170, 110, 255); GRAY = (150, 160, 175)
-BRAND = "CURIOSIDADES DO MUNDO"
+BRAND = "PONTO X"
+BRAND_COR = (170, 90, 255)  # roxo (marca do canal desde 06/12/2026)
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # ------------------------------------------------------------------ fontes
@@ -444,8 +445,8 @@ class Video:
             x += (wd + sp) * scale
 
     def brand(self, c):
-        c.text(W / 2, 96, BRAND, 34, (235, 240, 255), 0.85, stroke=4)
-        c.rect(W / 2 - 60, 128, W / 2 + 60, 134, YELLOW, 0.85, radius=3)
+        c.text(W / 2, 96, BRAND, 46, BRAND_COR, 0.95, stroke=5, stroke_color=(25, 10, 45))
+        c.rect(W / 2 - 60, 134, W / 2 + 60, 140, BRAND_COR, 0.9, radius=3)
 
     def title_overlay(self, c, gt, alpha=None, cover=False):
         """Título do vídeo em destaque (abertura e capa)."""
@@ -527,6 +528,7 @@ class Video:
             img = img.filter(ImageFilter.GaussianBlur(4))
             c = Ctx(0, 1, t, [0], 0); c.img = img; c.dr = ImageDraw.Draw(img)
         self.title_overlay(c, 0, alpha=1.0, cover=True)
+        self.brand(c)  # depois do degradê, para a marca não ficar apagada
         c.img.convert("RGB").save(path, quality=90)
         return path
 
