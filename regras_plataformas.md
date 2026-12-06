@@ -29,8 +29,9 @@ Estas regras existem para nos adequar às políticas de 2025–2026. Siga todas.
 - No título do YouTube não precisa de #shorts.
 
 ## 3. Rótulos de IA (transparência)
-- Instagram: "isAiGenerated": true. TikTok: "isAigc": true. YouTube: "isAiGeneratedContent": false
-  (é animação, não conteúdo realista) — se algum dia houver cena realista de pessoa/lugar, use true.
+Decisão do usuário (06/12/2026): rotular TUDO como IA em TODAS as redes, sempre.
+- Instagram: "isAiGenerated": true. TikTok: "isAigc": true. YouTube: "isAiGeneratedContent": true
+  (a narração é voz sintética realista). Nunca envie false em nenhuma rede.
 
 ## 4. Originalidade e variedade (contra "conteúdo inautêntico"/produzido em massa)
 - Cada vídeo precisa de cenas NOVAS desenhadas para o tema. Não reaproveite cenas dos exemplos.
@@ -45,3 +46,39 @@ Estas regras existem para nos adequar às políticas de 2025–2026. Siga todas.
 - Nunca poste o mesmo vídeo duas vezes na mesma rede. Nada de vídeos de terceiros.
 - Se o Metricool ou a rede devolver aviso de restrição, conteúdo inelegível ou similar: PARE de
   postar naquele horário e avise o usuário com o texto exato (PushNotification).
+
+## 6. Horário com variação (contra padrão de robô)
+- Não poste sempre no mesmo minuto. Horário do post = horário-base da faixa + desvio aleatório
+  de -15 a +15 min: `OFF=$(( $(shuf -i 0-30 -n1) - 15 ))` e
+  `TZ=America/Manaus date -d "hoje HH:MM $OFF min"` (ex.: `date -d "today 07:00 $OFF min"`).
+  Se esse horário for antes de agora+15 min, use agora+15 min.
+- Os três posts do mesmo vídeo (YouTube, TikTok, Instagram) saem no mesmo horário.
+
+## 7. Conteúdo de filosofia, psicologia e teorias (desde 07/12/2026)
+### Livros e autores (tarde, e manhã quando citar obras)
+- Explique as ideias com palavras próprias. Diga o autor e o livro na narração e na legenda
+  ("segundo Mark Manson, em A Sutil Arte..."). No máximo UMA citação literal por vídeo, com
+  menos de 15 palavras e entre aspas. Nunca leia trechos, listas ou capítulos em sequência.
+- Nunca mostre a capa do livro, foto ou rosto do autor (use `ficha_pessoa` e desenhos próprios).
+- Palavrões nos títulos: na voz e na legenda diga só "A Sutil Arte" ou "o livro A Sutil Arte de
+  Ligar o F*da-se" com asterisco; nunca pronuncie nem escreva o palavrão inteiro (reduz alcance).
+- Diga quando é opinião do autor e, se a ciência discorda ou é incerta, diga isso em 1 frase.
+### Psicologia e saúde mental
+- Nada de diagnóstico, "você tem X se..." ou promessa de cura. Fale de comportamentos comuns, não
+  de transtornos. Se o tema encostar em ansiedade, depressão ou sofrimento forte, inclua uma frase
+  lembrando que ajuda profissional existe.
+- Proibido como tema: suicídio, automutilação, transtornos alimentares.
+- Sem positividade tóxica e sem culpar a vítima: "assumir responsabilidade" é sobre o que a pessoa
+  pode fazer daqui para frente, não sobre culpa pelo que sofreu.
+### Filosofia (manhã)
+- Citações de filósofos são muito falsificadas na internet. Só use citação literal se ela estiver
+  na obra original ou numa fonte confiável (Stanford Encyclopedia of Philosophy, IEP, Britannica,
+  edição da obra). Na dúvida, parafraseie e atribua à escola ("os estoicos defendiam...").
+- Religião e espiritualidade: respeitoso, atribuído à tradição, sem dizer que uma fé está certa.
+### Teorias e mistérios (noite)
+- Teoria científica (paradoxo de Fermi, hipótese da simulação, multiverso...): diga claramente
+  que é hipótese e o que se sabe hoje.
+- Mito, lenda ou teoria da conspiração: só no formato "mito ou verdade", sempre dizendo o que é
+  falso e o que foi provado. Proibido: conspirações sobre saúde e vacinas, eleições, grupos étnicos
+  ou religiosos, e tragédias recentes. Coincidências virais (ex.: Lincoln–Kennedy) costumam ser
+  exageradas: confirme cada item nas fontes.
