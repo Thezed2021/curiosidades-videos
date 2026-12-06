@@ -82,3 +82,23 @@ Decisão do usuário (06/12/2026): rotular TUDO como IA em TODAS as redes, sempr
   falso e o que foi provado. Proibido: conspirações sobre saúde e vacinas, eleições, grupos étnicos
   ou religiosos, e tragédias recentes. Coincidências virais (ex.: Lincoln–Kennedy) costumam ser
   exageradas: confirme cada item nas fontes.
+
+## 8. Qualidade da animação 2D (pedido do usuário, 06/12/2026: "muito bem feitas, sem preguiça")
+- Todos os vídeos são 2D, feitos com o kit (engine.py + story.py). Nada de 3D.
+- Cenas NOVAS desenhadas para o roteiro: no mínimo uma cena por frase da narração (normalmente
+  8 a 14). Nenhuma cena parada: tudo com movimento contínuo (entradas, deslocamentos, zoom ou
+  parallax, personagens que respiram, piscam e gesticulam, partículas, luz).
+- Ilustre, não escreva: texto na tela é só apoio (palavra-chave, número). Proibido slide só de
+  texto por mais de 1,5 s.
+- Ideias abstratas (filosofia, psicologia) viram METÁFORAS VISUAIS desenhadas: mochila de pedras
+  = preocupações, ampulheta = tempo, labirinto, espelho, balança, ponte, tempestade que passa...
+  Use os personagens genéricos de story.py com expressão (mood) e pose que mudam conforme a fala.
+- Cenários com profundidade (fundo, plano médio, frente), sombras, luz e detalhes simples;
+  paleta coerente e diferente da do vídeo anterior.
+- Transições variadas e sincronizadas com a narração (c.mark): zoom, deslize, corte em movimento.
+- Revisão obrigatória: STILLS em 10 a 14 instantes e olhar stills/contact.png com atenção
+  (nada sobreposto ou cortado, texto legível, nada vazio ou "quebrado", elementos importantes
+  acima de y≈1450). Faça pelo menos UMA rodada de melhoria antes do render final, mesmo que pareça
+  bom. Depois do render, olhar check/final_contact.png; cena vazia, feia ou repetida = corrigir e
+  renderizar de novo.
+- É melhor atrasar o post (regra do agora+15 min) do que publicar animação fraca.
