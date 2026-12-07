@@ -31,3 +31,4 @@ Formato da linha: data — tema [autor — livro] [abertura: tipo] (pontos-chave
 ## Noite — coincidências, teorias e mistérios (19h30, desde 2026-12-07)
 Formato da linha: data — tema [categoria: coincidência / teoria / mistério / aleatório] [abertura: tipo] (pontos-chave)
 
+- 2026-12-07 — Mark Twain chegou e partiu com o cometa Halley [categoria: coincidência] [abertura: afirmação intrigante] (nasceu 30/11/1835, 2 semanas após o periélio de 16/11/1835; Tom Sawyer 1876; Halley volta a cada 75–76 anos; em 1909 disse que veio com o cometa e esperava ir embora com ele, "maior decepção da vida" se não; periélio 20/04/1910 e morte em 21/04/1910 aos 74, Redding; ressalvas: já sofria de angina e o cometa não estava perto da Terra — mais visível em maio de 1910) [paleta: meia-noite índigo/gelo/âmbar]
