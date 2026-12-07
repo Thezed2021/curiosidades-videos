@@ -19,6 +19,7 @@ para não repetir assuntos.
 
 ## Manhã — reflexões filosóficas (7h, desde 2026-12-07)
 Formato da linha: data — tema [filósofo/escola] [abertura: tipo] (pontos-chave)
+- 2026-12-07 — a vida não é curta, nós é que desperdiçamos tempo [Sêneca — Sobre a Brevidade da Vida / estoicismo] [abertura: comparação (carteira x tempo)] (c. 49 d.C., a Paulino; citação cap. 1 "não temos pouco tempo; perdemos muito dele"; vigiamos dinheiro e esbanjamos horas; vivemos como se fosse para sempre; adiar = perder o hoje; passado certo/futuro incerto/presente curto; não é encher a agenda, crítica aos ocupados; vida longa o bastante se bem usada) [paleta: aurora romana terracota/ouro/teal]
 
 ## Tarde — psicologia com base em livros (17h30, desde 2026-12-07)
 Formato da linha: data — tema [autor — livro] [abertura: tipo] (pontos-chave)
