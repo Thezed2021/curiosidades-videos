@@ -23,6 +23,7 @@ Formato da linha: data — tema [filósofo/escola] [abertura: tipo] (pontos-chav
 
 ## Tarde — psicologia com base em livros (17h30, desde 2026-12-07)
 Formato da linha: data — tema [autor — livro] [abertura: tipo] (pontos-chave)
+- 2026-12-07 — princípio "faça alguma coisa": não espere a motivação para começar [Mark Manson — A Sutil Arte] [abertura: mito ou verdade] (erro comum: esperar a vontade; ordem que achamos inspiração→motivação→ação vs. Manson ação→inspiração→motivação, cap. 7; dominós; trabalho adiado e só a 1ª linha; ciclo ação-ideia-vontade; ação também é causa da motivação; ativação comportamental na psicologia, ressalva "não é mágica"; menor ação possível) [paleta: petróleo/coral/menta]
 - 2026-12-07 (extra, 02:04) — o ciclo do inferno: ansioso por estar ansioso [Mark Manson — A Sutil Arte]
 - 2026-12-07 (extra, 02:34) — a lei do contrário: querer ser feliz te deixa infeliz (Alan Watts, estudo Mauss 2011) [Mark Manson — A Sutil Arte]
 - 2026-12-06 (postado no horário da noite, exemplo) — não é culpa sua, mas é sua responsabilidade [Mark Manson — A Sutil Arte] [abertura: afirmação] (falácia responsabilidade/culpa; bebê na porta; culpa = passado, responsabilidade = presente; culpar dá alívio rápido mas paralisa; demissão injusta e o próximo passo; pedir ajuda também é escolha)
