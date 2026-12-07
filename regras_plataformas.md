@@ -3,12 +3,13 @@
 O canal perdeu alcance (TikTok, YouTube) e o Instagram restringiu a conta por AUTOMAÇÃO (01/11/2026).
 Estas regras existem para nos adequar às políticas de 2025–2026. Siga todas.
 
-## 0. Instagram = publicação MANUAL (decisão do usuário, 01/11/2026)
-- Cada vídeo vira TRÊS posts no mesmo horário: A = youtube (autoPublish true),
-  B = tiktok (autoPublish true), C = instagram (autoPublish FALSE).
-- Com autoPublish false a Metricool só manda notificação para o app no celular e o usuário publica
-  à mão pelo Instagram. NUNCA mude o post do Instagram para autoPublish true nem junte o Instagram
-  com outra rede no mesmo post — até o usuário dizer o contrário.
+## 0. Instagram = publicação AUTOMÁTICA (decisão do usuário, 07/12/2026; antes era manual)
+- Cada vídeo vira TRÊS posts no mesmo horário: A = youtube, B = tiktok, C = instagram, todos com
+  autoPublish true. Não junte o Instagram com outra rede no mesmo post (cada rede tem texto e dados
+  próprios).
+- Se a Metricool devolver aviso de restrição, bloqueio ou inelegibilidade do Instagram: NÃO tente de
+  novo; recrie só o post C com autoPublish false (notificação no celular) e avise o usuário
+  (PushNotification) com o erro exato.
 
 ## 1. Legendas
 - 1ª linha: gancho direto com no máximo 1 emoji.
